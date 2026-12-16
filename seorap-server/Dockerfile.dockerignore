@@ -1,0 +1,12 @@
+**
+!seorap-server/
+!seorap-server/requirements.txt
+!seorap-server/seorap/
+!seorap-server/seorap/*.py
+!seorap-server/seorap/demo/
+!seorap-server/seorap/demo/capture.png
+!seorap-server/seorap/demo/memo.md
+!output/
+!output/pdf/
+!output/pdf/seorap-map-example-notice.pdf
+!output/seorap-shop-preview.html
